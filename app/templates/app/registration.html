@@ -1,0 +1,150 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+
+<div class="registration-form">
+    <h2>📝 Регистрация пользователя</h2>
+    <p>Заполните форму ниже для создания учётной записи:</p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <div class="form-group">
+            <label for="id_username">Имя пользователя:</label>
+            {{ regform.username }}
+            {% if regform.username.errors %}
+            <div class="error">{{ regform.username.errors }}</div>
+            {% endif %}
+            <small class="form-text">Только буквы, цифры и @/./+/-/_.</small>
+        </div>
+
+        <div class="form-group">
+            <label for="id_password1">Пароль:</label>
+            {{ regform.password1 }}
+            {% if regform.password1.errors %}
+            <div class="error">{{ regform.password1.errors }}</div>
+            {% endif %}
+            <small class="form-text">
+                <ul>
+                    <li>Пароль не должен быть похож на имя пользователя</li>
+                    <li>Должен содержать не менее 8 символов</li>
+                    <li>Не должен быть слишком простым</li>
+                </ul>
+            </small>
+        </div>
+
+        <div class="form-group">
+            <label for="id_password2">Подтверждение пароля:</label>
+            {{ regform.password2 }}
+            {% if regform.password2.errors %}
+            <div class="error">{{ regform.password2.errors }}</div>
+            {% endif %}
+            <small class="form-text">Введите пароль ещё раз для проверки.</small>
+        </div>
+
+        <button type="submit" class="btn btn-primary register-btn">
+            ✅ Зарегистрироваться
+        </button>
+    </form>
+
+    <div class="login-link">
+        <p>Уже есть аккаунт? <a href="{% url 'login' %}">Войдите здесь</a></p>
+    </div>
+</div>
+
+<style>
+    .registration-form {
+        max-width: 500px;
+        margin: 40px auto;
+        padding: 30px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+        .registration-form h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+    .form-group {
+        margin-bottom: 25px;
+    }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+            .form-group input:focus {
+                border-color: #3498db;
+                outline: none;
+                box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+            }
+
+    .form-text {
+        color: #7f8c8d;
+        font-size: 0.9rem;
+        margin-top: 5px;
+    }
+
+        .form-text ul {
+            padding-left: 20px;
+            margin: 5px 0;
+        }
+
+    .error {
+        color: #e74c3c;
+        font-size: 0.9rem;
+        margin-top: 5px;
+    }
+
+    .register-btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        background: #3498db;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+        .register-btn:hover {
+            background: #2980b9;
+        }
+
+    .login-link {
+        text-align: center;
+        margin-top: 25px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+    }
+
+        .login-link a {
+            color: #3498db;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+            .login-link a:hover {
+                text-decoration: underline;
+            }
+</style>
+
+{% endblock %}

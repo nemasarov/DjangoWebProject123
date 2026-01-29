@@ -1,0 +1,148 @@
+﻿{% extends "app/layout.html" %}
+
+{% block content %}
+
+<div class="login-form">
+    <h2>{{ title }}</h2>
+    
+    <form action="." method="post">
+        {% csrf_token %}
+        <h4>Войдите, используя учётную запись</h4>
+        <hr />
+        
+        <div class="form-group">
+            <label for="id_username">Имя пользователя:</label>
+            {{ form.username }}
+        </div>
+        
+        <div class="form-group">
+            <label for="id_password">Пароль:</label>
+            {{ form.password }}
+        </div>
+        
+        <div class="form-group">
+            <input type="hidden" name="next" value="/" />
+            <input type="submit" value="Войти" class="btn btn-primary" />
+        </div>
+        
+        {% if form.errors %}
+        <div class="alert alert-danger">
+            <strong>Ошибка!</strong> Пожалуйста, введите правильное имя пользователя и пароль.
+        </div>
+        {% endif %}
+    </form>
+    
+    <div class="registration-link">
+        <p>Нет аккаунта? <a href="{% url 'registration' %}">Зарегистрируйтесь здесь</a></p>
+    </div>
+</div>
+
+<style>
+    .login-form {
+        max-width: 400px;
+        margin: 50px auto;
+        padding: 30px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    .login-form h2 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+    }
+    
+    .login-form h4 {
+        color: #7f8c8d;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .form-group {
+        margin-bottom: 20px;
+    }
+    
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #2c3e50;
+    }
+    
+    .form-group input[type="text"],
+    .form-group input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid #ddd;
+        border-radius: 6px;
+        font-size: 1rem;
+        box-sizing: border-box;
+    }
+    
+    .form-group input[type="text"]:focus,
+    .form-group input[type="password"]:focus {
+        border-color: #3498db;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+    }
+    
+    .btn-primary {
+        width: 100%;
+        padding: 12px;
+        background: #3498db;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    
+    .btn-primary:hover {
+        background: #2980b9;
+    }
+    
+    .alert-danger {
+        background: #f8d7da;
+        color: #721c24;
+        padding: 15px;
+        border-radius: 6px;
+        border: 1px solid #f5c6cb;
+        margin-top: 20px;
+    }
+    
+    .registration-link {
+        text-align: center;
+        margin-top: 25px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+    }
+    
+    .registration-link a {
+        color: #3498db;
+        font-weight: bold;
+        text-decoration: none;
+    }
+    
+    .registration-link a:hover {
+        text-decoration: underline;
+    }
+    
+    hr {
+        border: none;
+        height: 1px;
+        background: #ecf0f1;
+        margin: 20px 0;
+    }
+</style>
+
+{% endblock %}
+
+{% block scripts %}
+    {% load static %}
+    <script src="{% static 'app/scripts/jquery.validate.min.js' %}"></script>
+{% endblock %}

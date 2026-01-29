@@ -1,0 +1,39 @@
+﻿# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+.venv/
+ENV/
+
+# Visual Studio
+.vs/
+*.pyproj
+*.pyproj.user
+*.sln
+*.suo
+obj/
+Bin/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Project files
+readme.html
+/media/
+/staticfiles/

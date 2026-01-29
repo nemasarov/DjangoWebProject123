@@ -1,0 +1,406 @@
+{% extends "app/layout.html" %}
+
+{% load static %}
+
+{% block content %}
+
+<h1>🔗 Полезные ресурсы</h1>
+
+<div class="simple-section">
+    <h2>📚 Ресурсы для учёбы</h2>
+    <p>Здесь собраны полезные сайты и материалы, которые помогают мне в изучении веб-разработки.</p>
+</div>
+
+<div class="resource-list">
+    <!-- Ресурс 1 -->
+    <div class="resource-item">
+        <div class="resource-icon">D</div>
+        <div class="resource-content">
+            <h3>Django Documentation</h3>
+            <p>Официальная документация Django. Здесь есть всё для изучения фреймворка.</p>
+            <div class="resource-links">
+                <a href="https://docs.djangoproject.com" target="_blank" class="simple-btn">Перейти →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ресурс 2 -->
+    <div class="resource-item">
+        <div class="resource-icon">P</div>
+        <div class="resource-content">
+            <h3>Python.org</h3>
+            <p>Официальный сайт Python. Можно скачать Python и посмотреть документацию.</p>
+            <div class="resource-links">
+                <a href="https://python.org" target="_blank" class="simple-btn">Перейти →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ресурс 3 -->
+    <div class="resource-item">
+        <div class="resource-icon">B</div>
+        <div class="resource-content">
+            <h3>Bootstrap</h3>
+            <p>CSS-фреймворк для создания красивых сайтов. Очень помогает в вёрстке.</p>
+            <div class="resource-links">
+                <a href="https://getbootstrap.com" target="_blank" class="simple-btn">Перейти →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ресурс 4 -->
+    <div class="resource-item">
+        <div class="resource-icon">W</div>
+        <div class="resource-content">
+            <h3>W3Schools</h3>
+            <p>Простые уроки по HTML, CSS, JavaScript. Отлично подходит для начинающих.</p>
+            <div class="resource-links">
+                <a href="https://www.w3schools.com" target="_blank" class="simple-btn">Перейти →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ресурс 5 -->
+    <div class="resource-item">
+        <div class="resource-icon">S</div>
+        <div class="resource-content">
+            <h3>Stack Overflow</h3>
+            <p>Сайт, где можно задать вопрос по программированию и получить ответ.</p>
+            <div class="resource-links">
+                <a href="https://stackoverflow.com" target="_blank" class="simple-btn">Перейти →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ресурс 6 -->
+    <div class="resource-item">
+        <div class="resource-icon">G</div>
+        <div class="resource-content">
+            <h3>GitHub</h3>
+            <p>Хранение кода и совместная работа над проектами. Обязательно для программиста.</p>
+            <div class="resource-links">
+                <a href="https://github.com" target="_blank" class="simple-btn">Перейти →</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="simple-section">
+    <h2>📖 Книги по программированию</h2>
+    <p>Книги, которые я рекомендую для изучения:</p>
+    
+    <table class="simple-table">
+        <tr>
+            <th>Название книги</th>
+            <th>Автор</th>
+            <th>Для чего</th>
+            <th>Моя оценка</th>
+        </tr>
+        <tr>
+            <td>«Изучаем Python»</td>
+            <td>Марк Лутц</td>
+            <td>Основы Python</td>
+            <td>★★★★★</td>
+        </tr>
+        <tr>
+            <td>«Django для начинающих»</td>
+            <td>Уильям Винсент</td>
+            <td>Изучение Django</td>
+            <td>★★★★☆</td>
+        </tr>
+        <tr>
+            <td>«HTML и CSS»</td>
+            <td>Джон Дакетт</td>
+            <td>Вёрстка сайтов</td>
+            <td>★★★★★</td>
+        </tr>
+        <tr>
+            <td>«Совершенный код»</td>
+            <td>Стив Макконнелл</td>
+            <td>Лучшие практики</td>
+            <td>★★★★☆</td>
+        </tr>
+    </table>
+</div>
+
+<div class="simple-section">
+    <h2>🎥 YouTube каналы</h2>
+    <p>Полезные YouTube каналы о программировании:</p>
+    
+    <div class="youtube-channels">
+        <div class="channel">
+            <h3>🟢 Владилен Минин</h3>
+            <p>Уроки по JavaScript, React, Vue</p>
+            <a href="https://www.youtube.com/c/VladilenMinin" target="_blank" class="youtube-link">Смотреть</a>
+        </div>
+        
+        <div class="channel">
+            <h3>🔵 Python Today</h3>
+            <p>Новости и уроки по Python</p>
+            <a href="https://www.youtube.com/c/PythonToday" target="_blank" class="youtube-link">Смотреть</a>
+        </div>
+        
+        <div class="channel">
+            <h3>🔴 WebDev</h3>
+            <p>Всё о веб-разработке</p>
+            <a href="https://www.youtube.com/c/WebDev" target="_blank" class="youtube-link">Смотреть</a>
+        </div>
+    </div>
+</div>
+
+<div class="simple-section">
+    <h2>📝 Мои заметки по Django</h2>
+    <p>Небольшая шпаргалка по основным командам Django:</p>
+    
+    <div class="code-block">
+        <pre><code># Создать проект
+django-admin startproject myproject
+
+# Создать приложение
+python manage.py startapp myapp
+
+# Запустить сервер
+python manage.py runserver
+
+# Создать миграции
+python manage.py makemigrations
+
+# Применить миграции
+python manage.py migrate
+
+# Создать суперпользователя
+python manage.py createsuperuser</code></pre>
+    </div>
+</div>
+
+<div class="simple-section">
+    <h2>🖼️ Логотипы технологий</h2>
+    <p>Технологии, которые я изучаю:</p>
+    
+    <div class="tech-logos">
+        <img src="https://via.placeholder.com/100x100/3498db/ffffff?text=HTML" alt="HTML" class="tech-logo">
+        <img src="https://via.placeholder.com/100x100/9b59b6/ffffff?text=CSS" alt="CSS" class="tech-logo">
+        <img src="https://via.placeholder.com/100x100/f1c40f/000000?text=JS" alt="JavaScript" class="tech-logo">
+        <img src="https://via.placeholder.com/100x100/2ecc71/ffffff?text=Python" alt="Python" class="tech-logo">
+        <img src="https://via.placeholder.com/100x100/1abc9c/ffffff?text=Django" alt="Django" class="tech-logo">
+        <img src="https://via.placeholder.com/100x100/e74c3c/ffffff?text=Bootstrap" alt="Bootstrap" class="tech-logo">
+    </div>
+</div>
+
+<style>
+    .simple-section {
+        background: #f8f9fa;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 25px 0;
+        border-left: 5px solid #f39c12;
+    }
+    
+    h1 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    h2 {
+        color: #e67e22;
+        margin-bottom: 20px;
+    }
+    
+    h3 {
+        color: #2c3e50;
+        margin: 0 0 10px 0;
+    }
+    
+    .resource-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin: 25px 0;
+    }
+    
+    .resource-item {
+        display: flex;
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        align-items: flex-start;
+        transition: all 0.3s;
+    }
+    
+    .resource-item:hover {
+        transform: translateX(10px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+    
+    .resource-icon {
+        background: #f39c12;
+        color: white;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-right: 20px;
+        flex-shrink: 0;
+    }
+    
+    .resource-content {
+        flex-grow: 1;
+    }
+    
+    .resource-content p {
+        color: #555;
+        margin-bottom: 15px;
+        line-height: 1.5;
+    }
+    
+    .simple-btn {
+        display: inline-block;
+        background: #f39c12;
+        color: white;
+        padding: 8px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s;
+    }
+    
+    .simple-btn:hover {
+        background: #e67e22;
+        transform: translateY(-2px);
+    }
+    
+    .simple-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+    }
+    
+    .simple-table th {
+        background: #f39c12;
+        color: white;
+        padding: 12px;
+        text-align: left;
+    }
+    
+    .simple-table td {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .simple-table tr:hover {
+        background: #fef5e7;
+    }
+    
+    .youtube-channels {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+    
+    .channel {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    
+    .channel h3 {
+        color: #e74c3c;
+        margin-bottom: 10px;
+    }
+    
+    .youtube-link {
+        display: inline-block;
+        background: #e74c3c;
+        color: white;
+        padding: 8px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+    
+    .youtube-link:hover {
+        background: #c0392b;
+    }
+    
+    .code-block {
+        background: #2c3e50;
+        color: #ecf0f1;
+        padding: 20px;
+        border-radius: 8px;
+        overflow-x: auto;
+        font-family: 'Courier New', monospace;
+    }
+    
+    code {
+        font-family: 'Courier New', monospace;
+    }
+    
+    .tech-logos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    
+    .tech-logo {
+        width: 100px;
+        height: 100px;
+        border-radius: 10px;
+        object-fit: cover;
+        border: 3px solid #f39c12;
+        transition: all 0.3s;
+    }
+    
+    .tech-logo:hover {
+        transform: scale(1.1) rotate(5deg);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    
+    p {
+        line-height: 1.6;
+        color: #555;
+        margin-bottom: 15px;
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Простая анимация для ресурсов
+        const resourceItems = document.querySelectorAll('.resource-item');
+        
+        resourceItems.forEach((item, index) => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateX(-20px)';
+            
+            setTimeout(() => {
+                item.style.transition = 'all 0.5s ease';
+                item.style.opacity = '1';
+                item.style.transform = 'translateX(0)';
+            }, index * 200);
+        });
+        
+        // Подсветка строк таблицы при наведении
+        const tableRows = document.querySelectorAll('.simple-table tr');
+        tableRows.forEach(row => {
+            row.addEventListener('mouseenter', function() {
+                this.style.backgroundColor = '#fef5e7';
+            });
+            
+            row.addEventListener('mouseleave', function() {
+                this.style.backgroundColor = '';
+            });
+        });
+    });
+</script>
+
+{% endblock %}

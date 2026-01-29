@@ -1,0 +1,96 @@
+﻿{% extends "app/layout.html" %}
+
+{% block content %}
+
+<h1>Добро пожаловать на мой сайт Django!</h1>
+
+<p>Этот сайт создан в рамках лабораторной работы по веб-разработке. Здесь я изучаю Django, HTML и CSS.</p>
+
+<div class="simple-section">
+    <h2>📋 О проекте</h2>
+    <p>Сайт создан с использованием фреймворка Django. Здесь я практикуюсь в создании веб-приложений.</p>
+</div>
+
+<div class="simple-section">
+    <h2>🎯 Цели проекта</h2>
+    <ul>
+        <li>Изучить основы Django</li>
+        <li>Научиться создавать HTML шаблоны</li>
+        <li>Освоить CSS для оформления сайта</li>
+        <li>Создать полноценный веб-сайт</li>
+    </ul>
+</div>
+
+<div class="simple-section">
+    <h2>📁 Содержание сайта</h2>
+    <div class="content-links">
+        <a href="{% url 'about' %}" class="simple-link">➡️ Обо мне</a>
+        <a href="{% url 'contact' %}" class="simple-link">➡️ Контакты</a>
+        <a href="{% url 'links' %}" class="simple-link">➡️ Полезные ресурсы</a>
+    </div>
+</div>
+
+<style>
+    .simple-section {
+        background: #f8f9fa;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 25px 0;
+        border-left: 5px solid #3498db;
+    }
+    
+    .content-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .simple-link {
+        display: block;
+        padding: 12px 20px;
+        background: white;
+        border: 2px solid #3498db;
+        border-radius: 8px;
+        color: #3498db;
+        text-decoration: none;
+        transition: all 0.3s;
+    }
+    
+    .simple-link:hover {
+        background: #3498db;
+        color: white;
+        transform: translateX(10px);
+    }
+    
+    h1 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    h2 {
+        color: #34495e;
+        margin-bottom: 15px;
+    }
+    
+    p {
+        line-height: 1.6;
+        color: #555;
+    }
+    
+    ul {
+        padding-left: 20px;
+    }
+    
+    li {
+        margin-bottom: 8px;
+        padding-left: 10px;
+    }
+    
+    li:hover {
+        color: #3498db;
+        font-weight: bold;
+    }
+</style>
+
+{% endblock %}

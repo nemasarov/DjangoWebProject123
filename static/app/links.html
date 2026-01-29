@@ -1,0 +1,42 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<h2>{{ title }}</h2>
+<h3>Полезные ресурсы по теме сайта</h3>
+
+<div class="row">
+    <!-- Ресурс 1 -->
+    <div class="col-md-4">
+        <h4>Django Documentation</h4>
+        <p>Официальная документация Django</p>
+        <a href="https://docs.djangoproject.com" target="_blank">
+            <img src="{% static 'app/content/django-logo.png' %}"
+                 alt="Django"
+                 style="width: 100px; height: auto;" />
+        </a>
+    </div>
+
+    <!-- Ресурс 2 -->
+    <div class="col-md-4">
+        <h4>Python.org</h4>
+        <p>Официальный сайт Python</p>
+        <a href="https://python.org" target="_blank">
+            <img src="{% static 'app/content/python-logo.png' %}"
+                 alt="Python"
+                 style="width: 100px; height: auto;" />
+        </a>
+    </div>
+
+    <!-- Ресурс 3 -->
+    <div class="col-md-4">
+        <h4>Bootstrap</h4>
+        <p>Фреймворк для создания сайтов</p>
+        <a href="https://getbootstrap.com" target="_blank">
+            <img src="{% static 'app/content/bootstrap-logo.png' %}"
+                 alt="Bootstrap"
+                 style="width: 100px; height: auto;" />
+        </a>
+    </div>
+</div>
+
+{% endblock %}

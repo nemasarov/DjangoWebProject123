@@ -1,0 +1,453 @@
+﻿{% extends "app/layout.html" %}
+
+{% block content %}
+
+<h1>📞 Контакты</h1>
+
+<div class="simple-section">
+    <h2>📍 Мои контактные данные</h2>
+    <div class="contact-card">
+        <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div class="contact-details">
+                <h3>Email</h3>
+                <p><a href="mailto:student@university.edu" class="simple-link">student@university.edu</a></p>
+                <small>Отвечаю в течение 24 часов</small>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div class="contact-details">
+                <h3>Телефон</h3>
+                <p><a href="tel:+79991234567" class="simple-link">+7 (999) 123-45-67</a></p>
+                <small>Звонить с 10:00 до 18:00</small>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <span class="contact-icon">🏫</span>
+            <div class="contact-details">
+                <h3>Учебное заведение</h3>
+                <p>Технический университет им. Иванова</p>
+                <small>Факультет информационных технологий</small>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div class="contact-details">
+                <h3>Адрес</h3>
+                <p>г. Москва, ул. Студенческая, д. 15</p>
+                <small>Корпус 3, аудитория 405</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="simple-section">
+    <h2>👥 Социальные сети</h2>
+    <p>Вы также можете найти меня в социальных сетях:</p>
+    
+    <div class="social-links">
+        <a href="https://vk.com/student" target="_blank" class="social-link vk">
+            <span class="social-icon">VK</span>
+            <span class="social-text">ВКонтакте</span>
+        </a>
+        
+        <a href="https://t.me/student" target="_blank" class="social-link telegram">
+            <span class="social-icon">TG</span>
+            <span class="social-text">Telegram</span>
+        </a>
+        
+        <a href="https://github.com/student" target="_blank" class="social-link github">
+            <span class="social-icon">GH</span>
+            <span class="social-text">GitHub</span>
+        </a>
+        
+        <a href="https://discord.gg/student" target="_blank" class="social-link discord">
+            <span class="social-icon">DS</span>
+            <span class="social-text">Discord</span>
+        </a>
+    </div>
+</div>
+
+<div class="simple-section">
+    <h2>📅 График консультаций</h2>
+    <p>Если вы одногруппник или преподаватель, вот когда я доступен для вопросов по лабораторным:</p>
+    
+    <table class="simple-table">
+        <tr>
+            <th>День недели</th>
+            <th>Время</th>
+            <th>Предмет</th>
+            <th>Место</th>
+        </tr>
+        <tr>
+            <td>Понедельник</td>
+            <td>14:00 - 16:00</td>
+            <td>Веб-разработка</td>
+            <td>Аудитория 305</td>
+        </tr>
+        <tr>
+            <td>Среда</td>
+            <td>15:00 - 17:00</td>
+            <td>Python</td>
+            <td>Аудитория 412</td>
+        </tr>
+        <tr>
+            <td>Пятница</td>
+            <td>13:00 - 15:00</td>
+            <td>Базы данных</td>
+            <td>Библиотека</td>
+        </tr>
+    </table>
+</div>
+
+<div class="simple-section">
+    <h2>📝 Форма обратной связи</h2>
+    <p>Если у вас есть вопросы по моему сайту или лабораторным работам, напишите мне:</p>
+    
+    <div class="simple-form">
+        <div class="form-group">
+            <label for="name">Ваше имя:</label>
+            <input type="text" id="name" class="form-control" placeholder="Введите ваше имя">
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Ваш email:</label>
+            <input type="email" id="email" class="form-control" placeholder="email@example.com">
+        </div>
+        
+        <div class="form-group">
+            <label for="subject">Тема:</label>
+            <select id="subject" class="form-control">
+                <option value="">Выберите тему</option>
+                <option value="lab">Вопрос по лабораторной</option>
+                <option value="project">Вопрос по проекту</option>
+                <option value="other">Другое</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Сообщение:</label>
+            <textarea id="message" class="form-control" rows="4" placeholder="Напишите ваше сообщение..."></textarea>
+        </div>
+        
+        <button class="submit-btn">📤 Отправить сообщение</button>
+    </div>
+</div>
+
+<div class="simple-section">
+    <h2>🗺️ Как добраться</h2>
+    <div class="map-placeholder">
+        <div class="map-image">
+            <div class="map-points">
+                <div class="point main">📍 Я здесь</div>
+                <div class="point metro">🚇 Станция метро "Студенческая"</div>
+                <div class="point bus">🚌 Остановка "Университет"</div>
+            </div>
+        </div>
+        <p class="map-caption">Схема проезда к учебному корпусу</p>
+    </div>
+</div>
+
+<style>
+    .simple-section {
+        background: #f8f9fa;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 25px 0;
+        border-left: 5px solid #9b59b6;
+    }
+    
+    h1 {
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    h2 {
+        color: #8e44ad;
+        margin-bottom: 20px;
+    }
+    
+    .contact-card {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    
+    .contact-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 25px;
+        padding-bottom: 25px;
+        border-bottom: 1px dashed #ddd;
+    }
+    
+    .contact-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+    
+    .contact-icon {
+        font-size: 2rem;
+        margin-right: 20px;
+        min-width: 50px;
+        text-align: center;
+    }
+    
+    .contact-details h3 {
+        color: #2c3e50;
+        margin: 0 0 5px 0;
+        font-size: 1.2rem;
+    }
+    
+    .contact-details p {
+        margin: 0 0 5px 0;
+        font-size: 1.1rem;
+    }
+    
+    .contact-details small {
+        color: #7f8c8d;
+        font-size: 0.9rem;
+    }
+    
+    .simple-link {
+        color: #9b59b6;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    
+    .simple-link:hover {
+        text-decoration: underline;
+        color: #8e44ad;
+    }
+    
+    .social-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+    }
+    
+    .social-link {
+        display: flex;
+        align-items: center;
+        padding: 15px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        transition: all 0.3s;
+    }
+    
+    .social-link.vk {
+        background: #4c75a3;
+    }
+    
+    .social-link.telegram {
+        background: #0088cc;
+    }
+    
+    .social-link.github {
+        background: #333;
+    }
+    
+    .social-link.discord {
+        background: #7289da;
+    }
+    
+    .social-link:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    
+    .social-icon {
+        background: rgba(255,255,255,0.2);
+        padding: 5px 10px;
+        border-radius: 5px;
+        margin-right: 10px;
+        font-size: 0.9rem;
+    }
+    
+    .simple-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+    }
+    
+    .simple-table th {
+        background: #9b59b6;
+        color: white;
+        padding: 12px;
+        text-align: left;
+    }
+    
+    .simple-table td {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .simple-table tr:hover {
+        background: #f3e6f8;
+    }
+    
+    .simple-form {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+    
+    .form-group {
+        margin-bottom: 20px;
+    }
+    
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #2c3e50;
+    }
+    
+    .form-control {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid #ddd;
+        border-radius: 6px;
+        font-size: 1rem;
+        transition: border 0.3s;
+    }
+    
+    .form-control:focus {
+        border-color: #9b59b6;
+        outline: none;
+    }
+    
+    .submit-btn {
+        background: #9b59b6;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 6px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        cursor: pointer;
+        width: 100%;
+        transition: background 0.3s;
+    }
+    
+    .submit-btn:hover {
+        background: #8e44ad;
+    }
+    
+    .map-placeholder {
+        background: #e8e8e8;
+        border-radius: 10px;
+        padding: 30px;
+        text-align: center;
+        margin-top: 20px;
+    }
+    
+    .map-image {
+        background: #bdc3c7;
+        height: 300px;
+        border-radius: 8px;
+        position: relative;
+        margin-bottom: 20px;
+    }
+    
+    .map-points {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+    }
+    
+    .point {
+        background: white;
+        padding: 10px 15px;
+        border-radius: 20px;
+        margin-bottom: 10px;
+        display: inline-block;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        font-weight: bold;
+    }
+    
+    .point.main {
+        background: #9b59b6;
+        color: white;
+    }
+    
+    .point.metro {
+        background: #3498db;
+        color: white;
+    }
+    
+    .point.bus {
+        background: #2ecc71;
+        color: white;
+    }
+    
+    .map-caption {
+        text-align: center;
+        font-style: italic;
+        color: #7f8c8d;
+        margin-top: 10px;
+    }
+    
+    p {
+        line-height: 1.6;
+        color: #555;
+        margin-bottom: 15px;
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const submitBtn = document.querySelector('.submit-btn');
+        const formControls = document.querySelectorAll('.form-control');
+        
+        submitBtn.addEventListener('click', function() {
+            let isValid = true;
+            
+            formControls.forEach(input => {
+                if (!input.value.trim()) {
+                    input.style.borderColor = '#e74c3c';
+                    isValid = false;
+                } else {
+                    input.style.borderColor = '#2ecc71';
+                }
+            });
+            
+            if (isValid) {
+                alert('Сообщение отправлено! Я отвечу вам в ближайшее время.');
+                formControls.forEach(input => {
+                    input.value = '';
+                    input.style.borderColor = '#ddd';
+                });
+            } else {
+                alert('Пожалуйста, заполните все поля!');
+            }
+        });
+        
+        formControls.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.style.borderColor = '#9b59b6';
+            });
+            
+            input.addEventListener('blur', function() {
+                if (this.value.trim()) {
+                    this.style.borderColor = '#2ecc71';
+                } else {
+                    this.style.borderColor = '#ddd';
+                }
+            });
+        });
+    });
+</script>
+
+{% endblock %}
